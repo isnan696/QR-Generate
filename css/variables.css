@@ -1,0 +1,18 @@
+:root {
+  --primary-color: #3b82f6;
+  --primary-hover-color: #2563eb;
+  --background-color: #0f172a;
+  --surface-color: #1e293b;
+  --surface-soft-color: #111827;
+  --border-color: #334155;
+  --success-color: #22c55e;
+  --error-color: #ef4444;
+  --warning-color: #f59e0b;
+  --text-color: #f8fafc;
+  --text-muted-color: #94a3b8;
+  --white-color: #ffffff;
+  --shadow-soft: 0 20px 60px rgba(2, 6, 23, 0.34);
+  --radius: 12px;
+  --radius-small: 8px;
+  --font-primary: "Poppins", sans-serif;
+}

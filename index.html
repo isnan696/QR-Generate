@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="QR Generator Pro untuk membuat QR Code URL dan teks secara instan di browser.">
+  <title>QR Generator Pro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/animation.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="brand" href="#" aria-label="QR Generator Pro">
+        <span class="brand__icon"><i class="fa-solid fa-qrcode" aria-hidden="true"></i></span>
+        <span class="brand__text">QR Generator Pro</span>
+      </a>
+    </header>
+
+    <main class="main">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Client-side QR maker</p>
+          <h1 class="hero__title" id="page-title">QR Generator Pro</h1>
+          <p class="hero__description">
+            Buat QR Code dari URL atau teks langsung di browser, lalu unduh sebagai PNG atau salin input dengan cepat.
+          </p>
+        </div>
+      </section>
+
+      <section class="generator" aria-label="QR generator form">
+        <article class="panel panel--form">
+          <form class="form" id="qr-form">
+            <label class="form__label" for="qr-input">URL atau teks</label>
+            <textarea class="form__input" id="qr-input" name="qr-input" rows="7" placeholder="Contoh: https://github.com atau Halo Dunia" required></textarea>
+            <p class="form__hint" id="input-type">Masukkan teks untuk mulai membuat QR Code.</p>
+
+            <div class="actions">
+              <button class="button button--primary" type="submit" id="generate-button">
+                <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+                Generate
+              </button>
+              <button class="button button--secondary" type="button" id="copy-button" disabled>
+                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                Copy Text
+              </button>
+              <button class="button button--ghost" type="button" id="clear-button">
+                <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+                Clear
+              </button>
+            </div>
+          </form>
+        </article>
+
+        <article class="panel panel--preview" aria-live="polite">
+          <div class="preview" id="qr-preview">
+            <div class="preview__empty" id="empty-state">
+              <i class="fa-solid fa-qrcode" aria-hidden="true"></i>
+              <p>QR Code akan tampil di sini.</p>
+            </div>
+            <div class="preview__qr" id="qr-code"></div>
+            <div class="loader" id="loader" hidden></div>
+          </div>
+
+          <button class="button button--download" type="button" id="download-button" disabled>
+            <i class="fa-solid fa-download" aria-hidden="true"></i>
+            Download PNG
+          </button>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Made with HTML, CSS, and JavaScript.</p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="libs/qrcode.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

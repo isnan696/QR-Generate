@@ -1,0 +1,39 @@
+@media (max-width: 900px) {
+  .generator {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .app {
+    width: min(100% - 24px, 1180px);
+  }
+
+  .header {
+    padding-top: 18px;
+  }
+
+  .brand__text {
+    font-size: 0.96rem;
+  }
+
+  .hero {
+    min-height: 190px;
+  }
+
+  .hero__description {
+    font-size: 0.94rem;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+
+  .actions {
+    grid-template-columns: 1fr;
+  }
+
+  .preview {
+    min-height: 300px;
+  }
+}
